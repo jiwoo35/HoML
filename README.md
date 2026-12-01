@@ -1,6 +1,6 @@
 # Hands on Machine Learning
 
-1. ML Oevrview & KNN
+1. ML Overview & KNN
 2. Linear / Logistic Regression Moedel
 3. Decision Tree
 4. SVM
